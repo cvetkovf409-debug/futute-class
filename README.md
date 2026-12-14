@@ -1,1 +1,0 @@
-# futute-class
